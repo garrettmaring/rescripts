@@ -9,7 +9,7 @@
   },
   "repository": "https://github.com/rescripts/rescripts/tree/master/packages/rescripts/use-tslint-config",
   "dependencies": {
-    "@rescripts/utilities": "^0.0.5",
+    "@rescripts/utilities": "^0.0.8",
     "ramda": "^0.26.0",
     "tslint-loader": "^3.5.4"
   }
